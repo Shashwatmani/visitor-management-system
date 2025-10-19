@@ -23,12 +23,12 @@ function VisitorForm() {
   const navigate = useNavigate();
 
   const personsList = [
-  { name: "GAURAV BHALOTIA", email: "akashverma0401@gmail.com" },
-  { name: "NAVEEN BHALOTIA", email: "akashverm0701@gmail.com" },
-  { name: "ASHWINI KUMAR", email: "akashverma0401@gmail.com" },
-  { name: "SHAFIQULLAH", email: "akashverm0701@gmail.com" },
-  { name: "SHAILENDRA SINGH", email: "akashverm0701@gmail.com" },
-  { name: "NIRAJ KISHORE", email: "akashverm0701@gmail.com" },
+  { name: "GAURAV BHALOTIA", email: "shashwatmt2002@gmail.com" },
+  { name: "NAVEEN BHALOTIA", email: "shashwatmt2002@gmail.com" },
+  { name: "ASHWINI KUMAR", email: "shashwatmt2002@gmail.com" },
+  { name: "SHAFIQULLAH", email: "shashwatmt2002@gmail.com" },
+  { name: "SHAILENDRA SINGH", email: "shashwatmt2002@gmail.com" },
+  { name: "NIRAJ KISHORE", email: "shashwatmt2002@gmail.com" },
   ];
 
 
